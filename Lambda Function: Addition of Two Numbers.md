@@ -10,18 +10,16 @@ To write a Python program that defines a **lambda function** which takes two arg
 
 ## 🧾 Program
 ```
-i=int(input())
-j=int(input())
-z=int(input())
+a=int(input()) 
 
-f = lambda a, b,c: a+b+c
+b=int(input()) 
 
-print(f(i, j,z))
+f=lambda a,b: a+b 
+
+print(f(a,b))
 ```
-
 ## Output
-![image](https://github.com/user-attachments/assets/360d8087-bedc-4580-a36c-72d37ea78660)
-
+<img width="461" height="186" alt="image" src="https://github.com/user-attachments/assets/04a8e045-5fb3-4e07-beef-208f62e97d6e" />
 
 ## Result
-Thus,the Python program that defines a lambda function which takes two arguments a and b, and returns their sum is created successfully.
+Thus, the program has been successfully executed.
